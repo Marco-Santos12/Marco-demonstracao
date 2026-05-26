@@ -1,0 +1,15 @@
+/workspaces/PrimeiraAplicacao/MeuProjeto/bin/Debug/net10.0/MeuProjeto
+/workspaces/PrimeiraAplicacao/MeuProjeto/bin/Debug/net10.0/MeuProjeto.deps.json
+/workspaces/PrimeiraAplicacao/MeuProjeto/bin/Debug/net10.0/MeuProjeto.runtimeconfig.json
+/workspaces/PrimeiraAplicacao/MeuProjeto/bin/Debug/net10.0/MeuProjeto.dll
+/workspaces/PrimeiraAplicacao/MeuProjeto/bin/Debug/net10.0/MeuProjeto.pdb
+/workspaces/PrimeiraAplicacao/MeuProjeto/obj/Debug/net10.0/MeuProjeto.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/PrimeiraAplicacao/MeuProjeto/obj/Debug/net10.0/MeuProjeto.AssemblyInfoInputs.cache
+/workspaces/PrimeiraAplicacao/MeuProjeto/obj/Debug/net10.0/MeuProjeto.AssemblyInfo.cs
+/workspaces/PrimeiraAplicacao/MeuProjeto/obj/Debug/net10.0/MeuProjeto.csproj.CoreCompileInputs.cache
+/workspaces/PrimeiraAplicacao/MeuProjeto/obj/Debug/net10.0/MeuProjeto.sourcelink.json
+/workspaces/PrimeiraAplicacao/MeuProjeto/obj/Debug/net10.0/MeuProjeto.dll
+/workspaces/PrimeiraAplicacao/MeuProjeto/obj/Debug/net10.0/refint/MeuProjeto.dll
+/workspaces/PrimeiraAplicacao/MeuProjeto/obj/Debug/net10.0/MeuProjeto.pdb
+/workspaces/PrimeiraAplicacao/MeuProjeto/obj/Debug/net10.0/MeuProjeto.genruntimeconfig.cache
+/workspaces/PrimeiraAplicacao/MeuProjeto/obj/Debug/net10.0/ref/MeuProjeto.dll
